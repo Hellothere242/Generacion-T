@@ -1,0 +1,146 @@
+/* Ejercicio 1: 5 formas distintas de seleccionar #especial */
+#especial {
+  background-color: #add8e6; /* 1: selector por ID */
+}
+div[id="especial"] {
+  background-color: #90ee90; /* 2: tipo + atributo */
+}
+.contenedor #especial {
+  background-color: #f08080; /* 3: descendiente dentro de contenedor */
+section[id="ejercicio1"] > .contenedor > #especial {
+  background-color: #ffa07a; /* 4: jerarquía específica */
+}
+*[id="especial"] {
+  background-color: #d3d3d3; /* 5: selector universal con atributo */
+}
+
+/* Ejercicio 2: Elementos pares de una lista */
+.lista-items li:nth-child(2n) {
+  background-color: #eaeaea;
+}
+
+/* Ejercicio 3: Pseudo-clases y pseudo-elementos */
+p::first-letter {
+  font-size: 150%;
+  color: crimson;
+}
+button:hover {
+  background-color: gold;
+}
+input[type="text"]:focus {
+  outline: 2px solid navy;
+}
+::selection {
+  background-color: indigo;
+  color: #fff;
+}
+a:hover {
+  text-decoration: none;
+  color: forestgreen;
+}
+
+/* Ejercicio 4: Hover y Focus en otros elementos */
+#ejercicio4 button:hover {
+  background-color: tomato;
+}
+#ejercicio4 input:focus {
+  border: 2px dotted firebrick;
+}
+
+/* Ejercicio 5: Clase .destacado */
+.destacado {
+  color: maroon;
+}
+
+/* Ejercicio 6: Primer p de cada section */
+section p:first-child {
+  font-weight: 700;
+}
+
+/* Ejercicio 7: divs hijos directos de otro div */
+div > div:not(:has(*)) {
+  border: 1px solid #333;
+}
+
+/* Ejercicio 8: último li de una lista ordenada */
+.lista-ordenada li:nth-last-child(1) {
+  font-size: 120%;
+}
+
+/* Ejercicio 9: enlaces sin target="_blank" */
+a[target]:not([target="_blank"]) {
+  text-decoration: underline dotted;
+}
+a:not([target]) {
+  text-decoration: underline dotted;
+}
+
+/* Ejercicio 10: p dentro de article */
+article > p {
+  line-height: 2;
+}
+
+/* Ejercicio 11: h2 con span */
+h2:has(span) span {
+  color: royalblue;
+}
+
+/* Ejercicio 12: imágenes con alt definido */
+img[alt]:not([alt=""]) {
+  border: 3px dashed seagreen;
+}
+
+/* Ejercicio 13: tercer li de lista desordenada */
+.lista-desordenada li:nth-of-type(3) {
+  font-style: oblique;
+}
+
+/* Ejercicio 14: filas impares en tabla */
+table tr:nth-child(odd) {
+  background-color: #f5f5f5;
+}
+
+/* Ejercicio 15: div con 2 o más clases */
+div[class*=" "] {
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Ejercicio 16: hover en buttons */
+#ejercicio16 button:hover {
+  background-color: palegreen;
+}
+
+/* Ejercicio 17: input text en form */
+form input[type="text"]:not(:disabled) {
+  border: 2px solid orchid;
+}
+
+/* Ejercicio 18: p inmediatamente después de h3 */
+h3 + p {
+  color: darkcyan;
+}
+
+/* Ejercicio 19: enlaces visitados */
+a:visited {
+  filter: opacity(60%);
+}
+
+/* Ejercicio 20: strong dentro de p */
+p > strong {
+  color: midnightblue;
+}
+
+/* Ejercicio 21: input deshabilitado */
+input:disabled {
+  background-color: gainsboro;
+}
+
+/* Ejercicio 22: li dentro de nav */
+nav ul > li {
+  padding: 8px 0;
+}
+
+/* Ejercicio 23: clases que contienen "importante" */
+[class*="importante"] {
+  font-weight: 600;
+}

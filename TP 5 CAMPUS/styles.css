@@ -1,0 +1,75 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+#modelo-caja {
+  margin-bottom: 40px;
+}
+
+.box {
+  width: 200px;
+  height: 100px;
+  padding: 20px;
+  border: 5px solid #1e272e;
+  margin: 10px;
+  background-color: #ff9ff3;
+  display: inline-block;
+}
+
+.content-box {
+  box-sizing: content-box;
+}
+
+.border-box {
+  box-sizing: border-box;
+  background-color: #feca57;
+}
+
+#posicionamiento {
+  position: relative;
+  height: 300px;
+  border: 1px dashed #48dbfb;
+  margin-bottom: 40px;
+}
+
+.static {
+  position: static;
+  background-color: #ff6b6b;
+  padding: 10px;
+}
+
+.relative {
+  position: relative;
+  top: 20px;
+  left: 20px;
+  background-color: #54a0ff;
+  padding: 10px;
+}
+
+.absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #5f27cd;
+  padding: 10px;
+}
+
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: #1dd1a1;
+  padding: 10px;
+  color: white;
+}
+
+.titulo-google {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+}
+
+.texto-google {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+}
